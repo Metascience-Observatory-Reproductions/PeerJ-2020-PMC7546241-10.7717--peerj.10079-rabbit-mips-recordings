@@ -1,0 +1,5 @@
+panel,plotted,n_plotted,file_values,n_agree,tolerance
+Fig. 11,"red trace, pixel columns",1906,"Rabbit9, 288 values",1906,0.05 degree
+Fig. 12B,experimental hourly means,24,"rabbits 1-14, hourly mean",0,0.3 degree
+Fig. 12B,control hourly means,24,"rabbits 15-17, hourly mean",0,0.3 degree
+Fig. 12A,highest curve at 24 h (21.1 degree),14,experimental rabbits' 24-h change in the sheet,1,at or below the highest curve
